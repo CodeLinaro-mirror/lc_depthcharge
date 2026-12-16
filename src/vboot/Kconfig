@@ -67,6 +67,14 @@ config PHYSICAL_REC_SWITCH
 	help
 	  Whether this platform has a physical recovery switch.
 
+config VBOOT_SHA_ARMV8_CE
+	bool "SHA256 implementation using ARMv8 Crypto Extension"
+	default y
+	depends on ARCH_ARM_V8
+	help
+	  This option enables SHA256 implementation using ARMv8 Crypto
+	  Extension instead of the software implementation in vboot.
+
 config MOCK_TPM
 	bool "Mock the TPM in vboot (TURN OFF BEFORE RELEASE)"
 	default n
